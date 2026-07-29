@@ -1,0 +1,14 @@
+{
+  "name": "last-30-wrapped",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Timeglass-powered Agent Skill that shows where your last 30 days really went.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "npm test && node scripts/validate-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

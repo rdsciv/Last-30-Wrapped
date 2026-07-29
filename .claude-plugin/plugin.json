@@ -1,0 +1,13 @@
+{
+  "name": "my-last-30-days",
+  "version": "1.0.0",
+  "description": "See where your month really went with a private Timeglass-powered work review.",
+  "author": {
+    "name": "Timeglass",
+    "url": "https://timeglass.ai"
+  },
+  "homepage": "https://rdsciv.github.io/Last-30-Wrapped/",
+  "repository": "https://github.com/rdsciv/Last-30-Wrapped",
+  "license": "MIT",
+  "skills": "./skills/"
+}

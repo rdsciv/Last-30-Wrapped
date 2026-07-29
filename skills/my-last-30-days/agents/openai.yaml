@@ -1,0 +1,14 @@
+interface:
+  display_name: "My Last 30 Days"
+  short_description: "See where your month really went"
+  brand_color: "#AEFF72"
+  default_prompt: "Use $my-last-30-days to review where my work went over the last 30 days."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "timeglass"
+      description: "Timeglass MCP access to private work summaries, meetings, projects, and activity records"
+
+policy:
+  allow_implicit_invocation: true

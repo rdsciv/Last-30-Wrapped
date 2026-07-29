@@ -1,0 +1,24 @@
+{
+  "name": "last-30-wrapped",
+  "owner": {
+    "name": "Timeglass",
+    "url": "https://timeglass.ai"
+  },
+  "metadata": {
+    "description": "A Timeglass-powered private monthly work review."
+  },
+  "plugins": [
+    {
+      "name": "my-last-30-days",
+      "description": "Find the wins, invisible work, people, patterns, and friction that shaped your last 30 days.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Timeglass",
+        "url": "https://timeglass.ai"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://rdsciv.github.io/Last-30-Wrapped/"
+    }
+  ]
+}

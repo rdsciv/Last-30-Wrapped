@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Last 30 Wrapped</title>
+  <desc id="desc">See where your month really went, powered by Timeglass.</desc>
+  <defs>
+    <radialGradient id="bg" cx="78%" cy="0%" r="90%"><stop offset="0" stop-color="#31562b"/><stop offset=".42" stop-color="#121912"/><stop offset="1" stop-color="#080a08"/></radialGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <g opacity=".15" stroke="#aeff72" fill="none"><circle cx="1145" cy="610" r="260"/><circle cx="1145" cy="610" r="330"/><circle cx="1145" cy="610" r="400"/></g>
+  <circle cx="72" cy="66" r="11" fill="#aeff72"/><text x="96" y="73" fill="#aeff72" font-family="monospace" font-weight="700" font-size="18" letter-spacing="2">TIMEGLASS · LAST 30 WRAPPED</text>
+  <text x="72" y="220" fill="#f1ffec" font-family="Arial,Helvetica,sans-serif" font-weight="750" font-size="82" letter-spacing="-5">See where your</text>
+  <text x="72" y="304" fill="#aeff72" font-family="Arial,Helvetica,sans-serif" font-weight="750" font-size="82" letter-spacing="-5">month really went.</text>
+  <text x="74" y="365" fill="#a8b4a3" font-family="Arial,Helvetica,sans-serif" font-size="24">Wins. Invisible work. People. Patterns. Friction worth fixing.</text>
+  <g filter="url(#shadow)"><rect x="72" y="420" width="327" height="66" rx="12" fill="#152015" stroke="#5b8d45"/><text x="98" y="462" fill="#c8ffa0" font-family="monospace" font-weight="700" font-size="22">/my-last-30-days</text></g>
+  <text x="74" y="554" fill="#f1ffec" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="20">Free forever for the first person at your company.</text>
+  <text x="74" y="585" fill="#71806c" font-family="Arial,Helvetica,sans-serif" font-size="17">Private by default · No credit card required</text>
+</svg>

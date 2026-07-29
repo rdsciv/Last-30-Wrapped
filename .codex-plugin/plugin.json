@@ -1,0 +1,24 @@
+{
+  "name": "my-last-30-days",
+  "version": "1.0.0",
+  "description": "Review where your work really went over the last 30 days through Timeglass MCP.",
+  "author": {
+    "name": "Timeglass",
+    "url": "https://timeglass.ai"
+  },
+  "homepage": "https://rdsciv.github.io/Last-30-Wrapped/",
+  "repository": "https://github.com/rdsciv/Last-30-Wrapped",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "My Last 30 Days",
+    "shortDescription": "See where your month really went.",
+    "longDescription": "My Last 30 Days uses Timeglass MCP to turn a private work record into a grounded monthly review of wins, invisible work, people helped, patterns, and friction loops.",
+    "developerName": "Timeglass",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://rdsciv.github.io/Last-30-Wrapped/",
+    "defaultPrompt": ["Show me where my last 30 days really went"],
+    "brandColor": "#AEFF72"
+  }
+}
